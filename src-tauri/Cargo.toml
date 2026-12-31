@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Moye — a local reader for AI-written Markdown"
 authors = ["Moye contributors"]
 edition = "2021"
+license-file = "../LICENSE"
 
 [lib]
 name = "md_viewer_lib"
